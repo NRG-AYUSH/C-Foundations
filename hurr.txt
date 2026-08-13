@@ -1,0 +1,20 @@
+#include <stdio.h>
+int hurr(num1)
+{
+    if(num==1)
+    {
+        return 1;
+    }
+    else
+    {
+        return num1*hurr(num1-1);
+    }
+}
+int main()
+{
+    int num1;
+    printf("Enter the number to find the fibonacci series: ");
+    scanf("%d",&num1);
+    printf("The fibonacci series is: %d",rec(num1));
+    return 0;
+}
